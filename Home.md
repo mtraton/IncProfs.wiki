@@ -14,3 +14,9 @@ Proponowany model działania aplikacji:
 2. Uruchomienie serwisów zbierających dane z sensorów i serwisu przeprowadzającego testowanie uczenia
 3. Ponowne wciśnięcie przycisku "Testowanie/Koniec testowanie"
 4. Wyświetlenie wyników testu, tj. dokładności klasyfikacji lub innych współczynników uczenia
+
+Pytania: 
+- jak zrealizować komunikację pomiędzy service'ami?
+- jak zaimplementować odbiór danych z sensorów (ContentObserver, Broadcasty?) - podobnie jak u Krzysztofa?
+- czy możemy zastosować klasteryzację do wyznaczenia klas?
+- w jaki sposób przekazywać na bieżąco dane z sensorów do strumienia -> tworzymy go z pliku
