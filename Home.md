@@ -16,7 +16,9 @@ Proponowany model działania aplikacji:
 4. Wyświetlenie wyników testu, tj. dokładności klasyfikacji lub innych współczynników uczenia
 
 Pytania: 
-- jak zrealizować komunikację pomiędzy service'ami?
-- jak zaimplementować odbiór danych z sensorów (ContentObserver, Broadcasty?) - podobnie jak u Krzysztofa?
+- jak zrealizować komunikację pomiędzy service'ami? Za pomocą Intentów?
+- czy odbiór danych z sensorów zrealizować za pomocą ContentObserverów?
 - czy możemy zastosować klasteryzację do wyznaczenia klas?
 - w jaki sposób przekazywać na bieżąco dane z sensorów do strumienia -> tworzymy go z pliku
+- do kiedy mamy ostateczny deadline, forma oddania?
+- wyniki kolokwium
