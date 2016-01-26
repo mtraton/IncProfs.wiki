@@ -18,6 +18,7 @@ Proponowany model działania aplikacji:
 Pytania: 
 - jak zrealizować komunikację pomiędzy service'ami? Za pomocą Intentów?
 - czy odbiór danych z sensorów zrealizować za pomocą ContentObserverów?
+- jak połączyć dane z sensorów - problem z synchronizacją
 - czy możemy zastosować klasteryzację do wyznaczenia klas?
 - w jaki sposób przekazywać na bieżąco dane z sensorów do strumienia -> tworzymy go z pliku
 - do kiedy mamy ostateczny deadline, forma oddania?
