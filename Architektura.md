@@ -1,7 +1,7 @@
 1. Sensors
-* uruchamianie sensorów
-* ustawienie częstotliwości próbkowania
-* pozamykanie sensorów po zakończeniu działania 
+    * uruchamianie sensorów
+    * ustawienie częstotliwości próbkowania
+    * pozamykanie sensorów po zakończeniu działania 
 
 2. Listening (pośrednik)
 * odbiór danych z sensorów jeśli nadeszła nowa dana (Brodcast Receiver?)
