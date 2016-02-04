@@ -39,4 +39,7 @@ czy nie wystarczy stworzyć serializowany obiekt zamiast serviceów, pamiętać 
 - w jaki sposób przekazywać na bieżąco dane z sensorów do strumienia -> tworzymy go z pliku
 - do kiedy mamy ostateczny deadline, forma oddania? następne spotkanie 9.02 chyba że będziemy mieli wcześniej coś do pokazania, kontakt mailowy
 ostateczny 19.02
-- wyniki kolokwium - do końca tego tygodnia, żeby był czas na poprawę
+
+
+Jak realizujemy lokalizację? T.j przez sensor AWARE Locations czy przez plugin Google Fused Location?
+
